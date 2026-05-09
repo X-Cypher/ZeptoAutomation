@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.example.zeptoautomation.tests.AddToCartTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 41.37 s -- in com.example.zeptoautomation.tests.AddToCartTest
